@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "br.arcus.morphshowdown.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SmashMixin",
+    "ServerDisguiseSyncManagerMixin",
+    "PersistentTransformStateManagerMixin",
+    "SelfBattlerManagerMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
