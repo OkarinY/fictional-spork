@@ -9,5 +9,16 @@
     "PersistentTransformStateManagerMixin",
     "SelfBattlerManagerMixin"
   ],
+  "client": [
+    "client.RemoteDisguiseRenderManagerMixin",
+    "client.SurrogateDisguiseControllerMixin",
+    "client.FirstPersonMorphRendererMixin",
+    "client.LocalDisguiseRenderHelperMixin",
+    "client.ClientDisguiseSyncManagerMixin",
+    "client.MorphCameraResolverMixin",
+    "client.TransformedPlayerRideRenderManagerMixin",
+    "client.SelfBattlerBattleCameraControllerMixin",
+    "client.MorphHitboxResolverMixin"
+  ],
   "injectors": { "defaultRequire": 1 }
 }
