@@ -123,6 +123,7 @@ public final class MorphSuspender {
     /** Rede de seguranca por tick: o estado suspenso sempre acompanha o estado real do Smash. */
     public static void tick(MinecraftServer server) {
         for (ServerPlayerEntity player : server.getPlayerManager().getPlayerList()) {
+            SelfBattlerBody.tick(player);
             boolean inSmash = Smash.active(player);
             boolean suspended = SUSPENDED.containsKey(player.getUuid());
             if (inSmash && !suspended) {

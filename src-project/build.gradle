@@ -18,6 +18,7 @@ dependencies {
 
     // Jars dos outros mods (coloque em libs/): PocketMorph, Real-Time Cobblemon e Cobblemon.
     // Sao usados SO para compilar; nada deles vai dentro do jar final.
+    compileOnly 'org.jetbrains.kotlin:kotlin-stdlib:2.0.21' // so para compilar (Function1/Unit do Cobblemon)
     modCompileOnly fileTree(dir: 'libs', include: ['*.jar'])
 }
 

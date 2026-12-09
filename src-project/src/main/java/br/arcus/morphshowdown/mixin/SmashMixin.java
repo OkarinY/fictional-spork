@@ -1,6 +1,7 @@
 package br.arcus.morphshowdown.mixin;
 
 import br.arcus.morphshowdown.MorphSuspender;
+import br.arcus.morphshowdown.SelfBattlerBody;
 import com.cobblemon.mod.common.entity.pokemon.PokemonEntity;
 import com.johnn.realtimecobblemon.Smash;
 import net.minecraft.server.network.ServerPlayerEntity;
@@ -13,6 +14,12 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(value = Smash.class, remap = false)
 public abstract class SmashMixin {
+
+    /** Tecla do Smash: se o jogador esta morphado e sem Pokemon em campo, solta o self battler e inicia. */
+    @Inject(method = "onToggle", at = @At("HEAD"), cancellable = true, remap = false)
+    private static void arcus$selfBattlerBody(ServerPlayerEntity player, int targetId, CallbackInfo ci) {
+        if (SelfBattlerBody.tryStart(player, targetId)) ci.cancel();
+    }
 
     /** Smash.start terminou: se a sessao realmente comecou, desliga o PocketMorph do jogador. */
     @Inject(method = "start", at = @At("RETURN"), remap = false)
