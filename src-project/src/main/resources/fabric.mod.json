@@ -8,9 +8,13 @@
   "license": "MIT",
   "environment": "*",
   "entrypoints": {
-    "main": ["br.arcus.morphshowdown.MorphShowdown"]
+    "main": ["br.arcus.morphshowdown.MorphShowdown"],
+    "client": ["br.arcus.morphshowdown.client.MorphDiag"]
   },
-  "mixins": ["arcus_morphshowdown.mixins.json"],
+  "mixins": [
+    "arcus_morphshowdown.mixins.json",
+    { "config": "arcus_morphshowdown.fix.mixins.json", "environment": "client" }
+  ],
   "depends": {
     "fabricloader": ">=0.15.0",
     "minecraft": "~1.21.1",

@@ -19,6 +19,6 @@ public final class MorphShowdown implements ModInitializer {
         // Rede de seguranca: garante suspend/restore mesmo se algum hook do Smash for perdido
         // (morte, desconexao, erro no meio da sessao).
         ServerTickEvents.END_SERVER_TICK.register(MorphSuspender::tick);
-        log("v2.0.0 carregado.");
+        log("v2.2.1 carregado.");
     }
 }
