@@ -1,0 +1,4 @@
+# Versao de diagnostico
+
+arcus_morphshowdown-2.2.0-diag.jar = igual ao 2.2.0 + comando de cliente /morphdiag (so mostra o erro escondido do Cobblemon; nao corrige nada).
+Instalar so no cliente, no lugar do jar 2.2.0. MorphDiag.java e o unico arquivo novo.
