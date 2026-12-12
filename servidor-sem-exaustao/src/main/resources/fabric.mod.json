@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "arcus_noexhaust",
+  "version": "${version}",
+  "name": "Arcus: Sem Exaustao (Cobble Strike)",
+  "description": "Mod so de servidor. Desliga, em memoria, a opcao defeat.exhausted_enabled do Cobble Strike: Pokemon selvagem com 0 HP deixa de ficar deitado com 1 de vida e volta a morrer na hora. Nao altera nenhum arquivo de config.",
+  "authors": ["Arcus"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["br.arcus.noexhaust.NoExhaust"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "cobblestrike": "*"
+  }
+}

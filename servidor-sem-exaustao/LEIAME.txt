@@ -1,0 +1,39 @@
+Arcus: Sem Exaustao (Cobble Strike)  -  versao 1.0.0
+=====================================================
+
+O QUE FAZ
+  Mod SO DE SERVIDOR. Desliga a opcao  defeat.exhausted_enabled  do Cobble Strike
+  (0.6.4): o Pokemon selvagem com 0 HP deixa de ficar deitado com 1 de vida
+  ("... is exhausted! Throw a Poke Ball at it.") e volta a morrer na hora, como
+  no Cobblemon sem o Cobble Strike.
+
+  Ele muda o valor SO NA MEMORIA do servidor. O arquivo
+  config/cobblestrike-common.toml NAO e alterado. A cada 10 s ele confere e, se o
+  Cobble Strike tiver religado a opcao (recarga de config), desliga de novo.
+
+COMO USAR
+  1) Coloque  arcus_noexhaust-1.0.0.jar  na pasta  mods  do SERVIDOR (so la; no
+     cliente ele nem carrega) e reinicie o servidor.
+  2) No log do servidor (latest.log) procure por  ArcusNoExhaust :
+       "Arcus Sem Exaustao carregado (somente servidor)."
+       "defeat.exhausted_enabled estava true; desligado em memoria. ..."
+     Se aparecer a segunda linha, funcionou.
+
+  Mensagens possiveis:
+    - "Cobble Strike nao esta instalado neste servidor; nada a fazer."
+    - "Config do Cobble Strike ainda nao carregada; tentando de novo..."  (normal, ele repete)
+    - "Nao consegui desligar a exaustao... (versao diferente da 0.6.4?)"  -> o Cobble Strike
+      mudou por dentro; use  defeat.exhausted_enabled = false  em
+      config/cobblestrike-common.toml (secao [defeat]) e me avise.
+
+REQUISITOS
+  Minecraft 1.21.1, Fabric Loader >= 0.15, Fabric API. Cobble Strike so e necessario
+  se voce quer que o mod tenha algum efeito.
+
+REMOVER
+  Tire o jar da pasta mods e reinicie. Nada foi gravado em arquivo, entao o
+  Cobble Strike volta ao comportamento normal dele.
+
+NOTA
+  Testado com classes falsas que imitam a estrutura do Cobble Strike 0.6.4 (nao
+  testado dentro do Minecraft).
